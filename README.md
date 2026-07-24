@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ba509745-ce25-4540-b5d5-37f80edaf6d2" />
+
 This project focuses on the relationship between protein stability and fluorescence function in GFP mutants. The primary objective is to optimize protein stability while preserving native fluorescence activity as much as possible, and to establish a rational protein design framework integrating:
 
 - Statistical patterns
@@ -240,3 +242,5 @@ Overall, this project presents a hierarchical protein engineering framework that
 - Dynamic similarity to WT
 
 thereby providing a comprehensive strategy for rational GFP optimization.
+
+
